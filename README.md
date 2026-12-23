@@ -1,4 +1,4 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Aitor Pérez — Data Engineer · AI Engineer · Barcelona"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Aitor Pérez — Data Engineer · Barcelona"></picture></p>
 
 ### Stack
 
