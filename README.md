@@ -7,6 +7,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/pandas-dark.svg"><img src="assets/pandas-light.svg" height="40" alt="pandas"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" height="40" alt="SQL"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mysql-dark.svg"><img src="assets/mysql-light.svg" height="40" alt="MySQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/duckdb-dark.svg"><img src="assets/duckdb-light.svg" height="40" alt="DuckDB"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/parquet-dark.svg"><img src="assets/parquet-light.svg" height="40" alt="Parquet"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/etl-dark.svg"><img src="assets/etl-light.svg" height="40" alt="ETL"></picture></p>
 <p><strong>Development</strong><br>
